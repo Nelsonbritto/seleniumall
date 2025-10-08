@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+
+<parameter name="email" value="nelsontwis123@gmail.com"></parameter>
+<parameter name="pw" value="Nels9059@123"></parameter>
+  <test thread-count="5" name="group">
+  
+    <classes>
+      <class name="mytest.TestForPriority"/>
+    </classes>
+  </test> <!-- group -->
+</suite> <!-- Suite -->
